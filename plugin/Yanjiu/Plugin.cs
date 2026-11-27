@@ -33,7 +33,6 @@ public sealed class Plugin : IAsyncDalamudPlugin
         RegisterCommand("/yanjiu",Command,"打开小烟酒；/yanjiu 模块名 参数；/yanjiu icons 打开图标浏览器");
         RegisterCommand("/xyj",Command,"打开小烟酒，或转发指定模块命令");
         RegisterCommand("/ymusic",(_,args)=>Command("/ymusic","MusicPlayer "+args),"打开或关闭 Yanjiu 音乐播放器悬浮窗（模块须已启用）");
-        if(!Services.Commands.Commands.ContainsKey("/omni"))RegisterCommand("/omni",Command,"兼容旧模块宏：/omni 模块名 参数；与 Omni 同时使用时请用 /yanjiu");
         pi.UiBuilder.Draw+=Draw;pi.UiBuilder.OpenConfigUi+=Open;pi.UiBuilder.OpenMainUi+=Open;Services.Framework.Update+=Update;
     }
     private void RegisterCommand(string name,IReadOnlyCommandInfo.HandlerDelegate handler,string help){if(Services.Commands.AddHandler(name,new CommandInfo(handler){HelpMessage=help,ShowInHelp=true,AllowedInMacros=true}))ownedCommands.Add(name);}
