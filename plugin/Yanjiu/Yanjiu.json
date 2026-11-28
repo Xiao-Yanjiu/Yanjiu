@@ -2,7 +2,7 @@
   "Author": "小烟酒",
   "Name": "小烟酒 · Yanjiu",
   "InternalName": "Yanjiu",
-  "AssemblyVersion": "0.1.6.6",
+  "AssemblyVersion": "0.1.6.7",
   "DalamudApiLevel": 15,
   "ApplicableVersion": "any",
   "Description": "小烟酒模块管理框架，提供在线和本地模块加载、收藏与分类筛选、图标浏览器及主题设置。\n支持经适配的 DR 和 Omni 模块。\n命令：/yanjiu；音乐播放器：/ymusic；图标浏览器：/yanjiu icons。\n0.1.6 测试版：新版在线模块 API 1、AFK 防掉线、DR 显示与过场规则修复。\n0.1.6.3：恢复旧版本收藏，保留个人配色并在迁移前备份；API 1 模块统一跟随 Yanjiu 当前主题。",
